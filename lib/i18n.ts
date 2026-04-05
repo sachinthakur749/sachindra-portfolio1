@@ -21,8 +21,8 @@ export interface Translation {
 export const translations: Record<Lang, Translation> = {
   en: {
     meta: {
-      title: "Sachindra Thakur — App Developer | Osaka, Japan",
-      description: "Crafting digital experiences with purpose. Mobile & web application developer based in Osaka, Japan.",
+      title: "Sachindra Thakur — Software Engineer | Mobile & Cloud | Osaka, Japan",
+      description: "Building connected devices and mobile apps. Versatile Software Engineer with expertise in Kotlin, KMP, Flutter, and cloud integration.",
     },
     nav: {
       logo: "ST",
@@ -36,9 +36,9 @@ export const translations: Record<Lang, Translation> = {
       langJa: "JA",
     },
     hero: {
-      badge: "App Developer & Designer",
+      badge: "Software Engineer | Mobile Developer",
       subtitle: "Mobile & Web App Developer",
-      description: "Specializing in React Native, Flutter, and Next.js — I build performant, polished applications that users love. From concept to launch.",
+      description: "Building connected devices and mobile apps with Kotlin, KMP, Flutter, and cloud integration. From concept to deployment.",
       ctaProjects: "See All Projects",
       ctaContact: "Contact Now",
     },
@@ -49,9 +49,9 @@ export const translations: Record<Lang, Translation> = {
       headingAfter: "Developer.",
       available: "Available for work",
       greeting: "Hello, I'm Sachindra Thakur",
-      role: "App Developer & Designer — Osaka, Japan",
-      bio1: "I'm a dedicated App Developer & Designer based in the vibrant city of Osaka, Japan. I specialize in creative design with seamless technical execution to craft exceptional digital experiences that drive results.",
-      bio2: "I blend clean architecture with intuitive user interfaces to build products that scale. After years of working across time zones, I'm now based in Osaka — where the balance of precision and creativity fuels every project I touch.",
+      role: "Software Engineer — MAGUCHI, Osaka",
+      bio1: "I'm a versatile Software Engineer based in Osaka, Japan, with expertise in building modern, high-performance applications across mobile, web, and cross-platform environments. I work with Kotlin, Jetpack Compose, and Kotlin Multiplatform (KMP) to create scalable solutions that run seamlessly on Android, iOS, and beyond.",
+      bio2: "Alongside Kotlin, I have experience with Flutter, Dart, Android Native, and integrating APIs, cloud services, and AI agents. With a strong focus on design, performance, and security, I'm passionate about crafting clean, responsive, and impactful software — from connected devices to intelligent applications.",
       keywords: "Keywords",
       connectText: "Connect with me",
       connectArrow: "→",
@@ -94,20 +94,20 @@ export const translations: Record<Lang, Translation> = {
       headingAfter: "That Deliver.",
       items: [
         {
-          title: "App Design",
-          description: "Designing intuitive, user-centric mobile and web app interfaces that boost engagement, conversions, and growth.",
+          title: "Mobile App Development",
+          description: "Native Android (Kotlin/Jetpack Compose) and cross-platform (Flutter/KMP) apps built for performance and scale.",
         },
         {
           title: "UI/UX Design",
-          description: "Crafting bold, engaging, and versatile UI/UX designs that elevate your product.",
+          description: "Crafting bold, engaging, and versatile UI/UX designs with Jetpack Compose, MVI architecture, and state management.",
         },
         {
-          title: "Visual Identity",
-          description: "Crafting distinctive, scalable brand identities that embody your vision and values.",
+          title: "Cloud & API Integration",
+          description: "Integrating APIs, cloud services, and AI agents to deliver intelligent, user-centric applications.",
         },
         {
-          title: "Prototyping",
-          description: "Bringing ideas to life with interactive, user-centered prototypes that simplify complexity.",
+          title: "Full-Stack Development",
+          description: "End-to-end solutions — React frontends, FastAPI backends, Dockerized deployment, and responsive interfaces.",
         },
       ],
     },
@@ -117,12 +117,12 @@ export const translations: Record<Lang, Translation> = {
       headingHighlight: "Work",
       headingAfter: "& Case Studies.",
       projects: [
-        { title: "Fitness Tracker App", category: "Mobile App", description: "A cross-platform fitness app with real-time activity tracking and health insights.", tag: "React Native" },
-        { title: "E-Commerce Platform", category: "Web App", description: "Full-stack marketplace with inventory management, payments, and analytics.", tag: "Next.js" },
-        { title: "Social Dashboard", category: "UI/UX Design", description: "Analytics dashboard with data visualization and role-based access control.", tag: "Figma" },
-        { title: "Task Management System", category: "Mobile App", description: "Team collaboration app with real-time sync, offline mode, and push notifications.", tag: "Flutter" },
-        { title: "Food Delivery App", category: "Mobile App", description: "Restaurant discovery, real-time order tracking, and driver routing.", tag: "React Native" },
-        { title: "Portfolio CMS", category: "Web App", description: "Headless CMS built for creatives to showcase and manage their work.", tag: "Sanity" },
+        { title: "MAGUCHI Logistic", category: "Kotlin Multiplatform", description: "Multiplatform app showcasing logistics features with Jetpack Compose UI.", tag: "Kotlin" },
+        { title: "Full-Stack Notes App", category: "Web App", description: "React frontend with FastAPI backend, user auth, offline support, and Dockerized deployment.", tag: "React" },
+        { title: "IoT Android App", category: "Mobile App", description: "Jetpack Compose IoT app with MVI architecture, real-time data streams using StateFlow.", tag: "Jetpack Compose" },
+        { title: "Enterprise Solutions", category: "Enterprise", description: "Built at Bitskraft — scalable Kotlin apps for enterprise clients with cloud integration.", tag: "Kotlin" },
+        { title: "Firebase Mobile Apps", category: "Mobile App", description: "Developed at Miracle Interface — Firebase-powered applications with real-time features.", tag: "Firebase" },
+        { title: "Cross-Platform Apps", category: "Mobile & Web", description: "Flutter and KMP applications delivering native-like experiences across platforms.", tag: "Flutter" },
       ],
     },
     comparison: {
@@ -179,8 +179,8 @@ export const translations: Record<Lang, Translation> = {
   },
   ja: {
     meta: {
-      title: "Sachindra Thakur — アプリ開発者 | 大阪、日本",
-      description: "目的を持って、デジタル体験を作り出す。大阪を拠点とするモバイル＆Web アプリ開発者。",
+      title: "Sachindra Thakur — ソフトウェアエンジニア | モバイル & クラウド | 大阪、日本",
+      description: "コネクテッドデバイスとモバイルアプリを構築。Kotlin、KMP、Flutter、クラウドインテグレーションに精通した多才なソフトウェアエンジニア。",
     },
     nav: {
       logo: "ST",
@@ -194,9 +194,9 @@ export const translations: Record<Lang, Translation> = {
       langJa: "日本語",
     },
     hero: {
-      badge: "アプリ開発者 & デザイナー",
+      badge: "ソフトウェアエンジニア | モバイル開発者",
       subtitle: "モバイル & Web アプリ開発者",
-      description: "React Native、Flutter、Next.js を専門とし、ユーザーに愛される高品質なアプリを構築します。構想からリリースまで。",
+      description: "Kotlin、KMP、Flutter、クラウドインテグレーションを使い、コネクテッドデバイスとモバイルアプリを構築。構想からデプロイまで。",
       ctaProjects: "実績を見る",
       ctaContact: "お問い合わせ",
     },
@@ -207,9 +207,9 @@ export const translations: Record<Lang, Translation> = {
       headingAfter: "開発者",
       available: "お仕事募集中",
       greeting: "こんにちは、サチン・タクールです",
-      role: "アプリ開発者 & デザイナー — 大阪、日本",
-      bio1: "大阪を拠点とするアプリ開発者＆デザイナーです。クリエイティブなデザインとシームレスな技術実行を組み合わせ、結果を生み出す優れたデジタル体験を作り上げます。",
-      bio2: "クリーンなアーキテクチャと直感的なUIを組み合わせ、スケーラブルな製品を構築します。複数のタイムゾーンでの活動を経て、現在は大阪を拠点に、精密さと創造性のバランスで、すべてのプロジェクトに情熱を注いでいます。",
+      role: "ソフトウェアエンジニア — MAGUCHI、大阪",
+      bio1: "大阪を拠点とする多才なソフトウェアエンジニアです。Kotlin、Jetpack Compose、Kotlin Multiplatform（KMP）を専門とし、モバイル、Web、クロスプラットフォーム環境でモダンで高性能なアプリケーションを構築しています。Android、iOS、その他でシームレスに動作するスケーラブルなソリューションを作ります。",
+      bio2: "Kotlinに加え、Flutter、Dart、Android Native、API、クラウドサービス、AIエージェントのインテグレーションにも経験を有しています。デザイン、パフォーマンス、セキュリティに重点を置き、クリーンでレスポンシブ、そしてインパクトのあるソフトウェアの構築に熱意を持っています。",
       keywords: "キーワード",
       connectText: "つながる",
       connectArrow: "→",
@@ -252,20 +252,20 @@ export const translations: Record<Lang, Translation> = {
       headingAfter: "をお届けします。",
       items: [
         {
-          title: "アプリデザイン",
-          description: "エンゲージメント、コンバージョン、成長を促進する直感的なモバイル＆Web アプリインターフェースをデザインします。",
+          title: "モバイルアプリ開発",
+          description: "ネイティブAndroid（Kotlin/Jetpack Compose）とクロスプラットフォーム（Flutter/KMP）アプリ。パフォーマンスとスケーラビリティを重視。",
         },
         {
           title: "UI/UX デザイン",
-          description: "大胆で魅力的、そして多用途なUI/UXデザインで、あなたのプロダクトを次のレベルへ。",
+          description: "Jetpack Compose、MVIアーキテクチャ、ステート管理を活用した大胆で魅力的なUI/UXデザイン。",
         },
         {
-          title: "ビジュアルアイデンティティ",
-          description: "ビジョンと価値観を体現する独自のブランドアイデンティティを構築します。",
+          title: "クラウド & APIインテグレーション",
+          description: "API、クラウドサービス、AIエージェントを統合し、インテリジェントでユーザー中心のアプリを配信。",
         },
         {
-          title: "プロトタイピング",
-          description: "複雑さをシンプルにする、インタラクティブでユーザー中心のプロトタイプでアイデアを形にします。",
+          title: "フルスタック開発",
+          description: "エンドツーエンドのソリューション。Reactフロントエンド、FastAPIバックエンド、Dockerデプロイメント、レスポンシブインターフェース。",
         },
       ],
     },
@@ -275,12 +275,12 @@ export const translations: Record<Lang, Translation> = {
       headingHighlight: "実績",
       headingAfter: "& ケーススタディ",
       projects: [
-        { title: "フィットネストラッカー", category: "モバイルアプリ", description: "リアルタイムの活動追跡とヘルスインサイトを提供するクロスプラットフォームフィットネスアプリ。", tag: "React Native" },
-        { title: "Eコマースプラットフォーム", category: "ウェブアプリ", description: "在庫管理、決済、分析機能を備えたフルスタックマーケットプレイス。", tag: "Next.js" },
-        { title: "ソーシャルダッシュボード", category: "UI/UX デザイン", description: "データ可視化とロールベースのアクセスコントロールを備えた分析ダッシュボード。", tag: "Figma" },
-        { title: "タスク管理システム", category: "モバイルアプリ", description: "リアルタイム同期、オフラインモード、プッシュ通知を備えたチームコラボレーションアプリ。", tag: "Flutter" },
-        { title: "フードデリバリーアプリ", category: "モバイルアプリ", description: "レストラン発見、リアルタイム注文追跡、配送員ルーティング機能。", tag: "React Native" },
-        { title: "ポートフォリオ CMS", category: "ウェブアプリ", description: "クリエイターが自分の作品を展示・管理するためのヘッドレスCMS。", tag: "Sanity" },
+        { title: "MAGUCHI ロジスティクス", category: "Kotlin Multiplatform", description: "Jetpack Compose UIを使った物流機能を備えたマルチプラットフォームアプリ。", tag: "Kotlin" },
+        { title: "フルスタックノートアプリ", category: "ウェブアプリ", description: "Reactフロントエンド + FastAPIバックエンド、ユーザー認証、オフライン対応、Dockerデプロイ。", tag: "React" },
+        { title: "IoT Androidアプリ", category: "モバイルアプリ", description: "MVIアーキテクチャ、StateFlowによるリアルタイムデータストリーム、Jetpack ComposeのIoTアプリ。", tag: "Jetpack Compose" },
+        { title: "エンタープライズ ソリューション", category: "エンタープライズ", description: "Bitskraftで構築 — クラウドインテグレーションを備えたエンタープライズクライアント向けスケーラブルなKotlinアプリ。", tag: "Kotlin" },
+        { title: "Firebase モバイルアプリ", category: "モバイルアプリ", description: "Miracle Interfaceで開発 — リアルタイム機能を備えたFirebaseベースのモバイルアプリ。", tag: "Firebase" },
+        { title: "クロスプラットフォームアプリ", category: "モバイル & ウェブ", description: "FlutterとKMPによる、プラットフォーム間でネイティブのような体験を届けるアプリ。", tag: "Flutter" },
       ],
     },
     comparison: {

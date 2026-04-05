@@ -52,8 +52,8 @@ export function About() {
   const { t } = useI18n();
   const { lang } = useI18n();
   const keywords = lang === "en"
-    ? ["App Design", "App Development", "UI/UX Design", "React Native", "Flutter", "Next.js", "TypeScript", "Prototyping", "API Development"]
-    : ["アプリデザイン", "アプリ開発", "UI/UX デザイン", "React Native", "Flutter", "Next.js", "TypeScript", "プロトタイピング", "API 開発"];
+    ? ["Kotlin", "KMP", "Jetpack Compose", "Flutter", "Dart", "React", "FastAPI", "Firebase", "Docker", "StateFlow", "MVI", "Git", "CI/CD", "Agile"]
+    : ["Kotlin", "KMP", "Jetpack Compose", "Flutter", "Dart", "React", "FastAPI", "Firebase", "Docker", "StateFlow", "MVI", "Git", "CI/CD", "アジャイル"];
 
   return (
     <section id="about" className="relative w-full px-6 py-24 md:px-12 lg:px-24 overflow-hidden bg-section-bg border-t border-white/[0.04]">
